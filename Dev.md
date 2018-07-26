@@ -14,3 +14,4 @@ Run the Vue app in development mode, specifying the ENDPOINT exposing the coderb
 npm run dev
 ```
 
+Note that hot-reload doesn't consider updates in the environment variables, you need a full restart to trigger a webpack build.
