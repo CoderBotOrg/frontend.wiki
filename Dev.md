@@ -8,9 +8,9 @@ source bin/activate
 python3 init.py
 ```
 
-Run the Vue app in development mode, specifying the ENDPOINT exposing the coderbot API:
+Run the Vue app in development mode, specifying the ENDPOINT exposing the coderbot API in `config/dev.env.js`
 
 ```
-CB_ENDPOINT=
+npm run dev
 ```
 
