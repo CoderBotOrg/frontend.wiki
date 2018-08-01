@@ -5,6 +5,7 @@
 ### Environment setup
 
 - [Understanding environments in VueJS](https://medium.com/@florenceokosun/understanding-environments-in-vuejs-74e94a139b8b)
+- [node-blockly](https://github.com/mo4islona/node-blockly)
 
 ### Using Blockly
 
