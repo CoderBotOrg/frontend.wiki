@@ -5,11 +5,17 @@
 ### Environment setup
 
 - [Understanding environments in VueJS](https://medium.com/@florenceokosun/understanding-environments-in-vuejs-74e94a139b8b)
-- [node-blockly](https://github.com/mo4islona/node-blockly)
+- [node-blockly](https://github.com/mo4islona/node-blockly) - libxmljs doesn't install, node-gyp doesn't build. Download static build and move it to node_modules, as temp workaround.
 
 ### Using Blockly
 
 - [Workspace injecting not working](https://stackoverflow.com/questions/42236989/importing-module-that-uses-getelementbyid-in-vuejs-component)
+- [React Blockly component](https://github.com/patientslikeme/react-blockly-component)
+- [Blockly dev forum](https://groups.google.com/forum/#!forum/blockly) some questions about firing events
+- [Blockly dev forum/vuejs tagged](https://groups.google.com/forum/#!searchin/blockly/vue.js%7Csort:date)
+- [Can't interact with blockly in Vue](https://stackoverflow.com/questions/48686377/blockly-can-console-log-but-cant-interact-with-the-workspace-when-using-vue-js)
+- [Vue wrappers, custom elements](https://vuejs.org/v2/examples/select2.html)
+- [Vue and Jquery](https://vuejsdevelopers.com/2017/05/20/vue-js-safely-jquery-plugin/)
 
 ### Defining templates
 
