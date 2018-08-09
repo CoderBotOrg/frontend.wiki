@@ -16,6 +16,7 @@
 - [Can't interact with blockly in Vue](https://stackoverflow.com/questions/48686377/blockly-can-console-log-but-cant-interact-with-the-workspace-when-using-vue-js)
 - [Vue wrappers, custom elements](https://vuejs.org/v2/examples/select2.html)
 - [Vue and Jquery](https://vuejsdevelopers.com/2017/05/20/vue-js-safely-jquery-plugin/)
+- [Vue Wrapper Element](https://laravel-news.com/vue-wrapper-component)
 
 ### Defining templates
 
