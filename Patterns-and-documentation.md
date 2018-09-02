@@ -26,3 +26,8 @@
 
 - [Dynamic & Async Components](https://vuejs.org/v2/guide/components-dynamic-async.html)
 - [Dynamic imports with Webpack](https://medium.com/scrumpy/dynamic-component-templates-with-vue-js-d9236ab183bb)
+
+### Persistence
+
+- [Vue.js - Client side storage](https://vuejs.org/v2/cookbook/client-side-storage.html)
+- [localStorage example](https://travishorn.com/add-localstorage-to-your-vue-app-in-2-lines-of-code-56eb2c9f371b)
