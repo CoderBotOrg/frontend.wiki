@@ -27,6 +27,16 @@
 - [Dynamic & Async Components](https://vuejs.org/v2/guide/components-dynamic-async.html)
 - [Dynamic imports with Webpack](https://medium.com/scrumpy/dynamic-component-templates-with-vue-js-d9236ab183bb)
 
+### Dynamic Event binding
+
+- https://codesandbox.io/s/91yzppj9jo
+- https://codesandbox.io/s/91630xxr34
+- https://codesandbox.io/s/wnyn3nzlm5
+
+### Async CSS (re)computing?
+
+- https://codepen.io/richardtallent/pen/yvpERW/
+
 ### Persistence
 
 - [Vue.js - Client side storage](https://vuejs.org/v2/cookbook/client-side-storage.html)
